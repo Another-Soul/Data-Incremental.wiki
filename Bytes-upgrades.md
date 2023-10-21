@@ -1,3 +1,5 @@
+# Bytes upgrades
+
 Bytes upgrades are the starting way to store Bytes. There are a total of 3 Bytes upgrades as of v0.1: **Binary Decoder**, **Multi-Processing**, **Data Cascade**.
 
 1. **Binary Decoder**
