@@ -1,0 +1,1 @@
+Efficiency is the second layer after Bytes. Efficiency boosts Bytes gain by (Efficiency / 100). You get Efficiency by converting your Bytes, which follows the formula ((log10(Bytes + 1) ^ 2.4) / 54.56).
